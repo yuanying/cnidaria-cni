@@ -9,7 +9,7 @@
 # node's bridge through the real bridge / host-local / portmap plugins driven by the
 # real conflist (ADR 0001), not through a stand-in.
 # renovate: datasource=github-releases depName=containernetworking/plugins
-ARG CNI_PLUGINS_VERSION=v1.9.1
+ARG CNI_PLUGINS_VERSION=v1.10.0
 
 FROM golang:1.27-trixie
 ARG CNI_PLUGINS_VERSION
